@@ -1,14 +1,14 @@
 {
-  "alpha": "0.7",
-  "versao": "0.7.0",
-  "download": "https://github.com/andreluizferreira1988-coder/giro-updates/releases/download/alpha-0.7/PixelSpin_Alpha_0.7_instalador.zxp",
+  "alpha": "0.11",
+  "versao": "0.11.0",
+  "download": "https://github.com/andreluizferreira1988-coder/giro-updates/releases/download/alpha-0.11/PixelSpin_Alpha_0.11_instalador.zxp",
   "variantes": {
-    "oficial": "https://github.com/andreluizferreira1988-coder/giro-updates/releases/download/alpha-0.7/PixelSpin_Alpha_0.7_instalador.zxp"
+    "oficial": "https://github.com/andreluizferreira1988-coder/giro-updates/releases/download/alpha-0.11/PixelSpin_Alpha_0.11_instalador.zxp"
   },
   "sha256": {
-    "oficial": "31c67428d2f1b8d9e05d7e3058024d8bc04d8662d0e6f6d37af946115a40546a"
+    "oficial": "9287ef4bb60614d8b0c43387bfc61678174ed51d9551043dc861583860b26f50"
   },
-  "notas": "PixelSpin Alpha 0.7 mega revisao atualizacao a prova de falha, correcoes render/host, PT/EN.",
+  "notas": "PixelSpin Alpha 0.11 - distancia entre cards nos Ajustes, fundo opcional transparente, atualizacao a prova de falha.",
   "canal": "stable",
   "beta": null
 }
