@@ -1,14 +1,1 @@
-{
-  "alpha": "0.11",
-  "versao": "0.11.0",
-  "download": "https://github.com/andreluizferreira1988-coder/giro-updates/releases/download/alpha-0.11/PixelSpin_Alpha_0.11_instalador.zxp",
-  "variantes": {
-    "oficial": "https://github.com/andreluizferreira1988-coder/giro-updates/releases/download/alpha-0.11/PixelSpin_Alpha_0.11_instalador.zxp"
-  },
-  "sha256": {
-    "oficial": "9287ef4bb60614d8b0c43387bfc61678174ed51d9551043dc861583860b26f50"
-  },
-  "notas": "PixelSpin Alpha 0.11 - distancia entre cards nos Ajustes, fundo opcional transparente, atualizacao a prova de falha.",
-  "canal": "stable",
-  "beta": null
-}
+{"alpha": "0.13", "versao": "0.13.0", "download": "https://github.com/andreluizferreira1988-coder/giro-updates/releases/download/alpha-0.13/PixelSpin_Alpha_0.13_instalador.zxp", "variantes": {"oficial": "https://github.com/andreluizferreira1988-coder/giro-updates/releases/download/alpha-0.13/PixelSpin_Alpha_0.13_instalador.zxp"}, "sha256": {"oficial": "ce6cc15cdd2cbb7cbf949082cc0d97c9f49f9972ef9cf9bf7ceac111b4a2ea7d"}, "notas": "PixelSpin Alpha 0.13 - validacao de pacote estrita (allowlist fechada, host so Premiere, icone PNG, assinatura/mimetype, versao do canal e do painel/host conferidas, variante conferida), ZIP com CRC/rawSize/flags, contato via cep.util, download com prazo total e redirect relativo, canal/restart honestos. So oficial. Prova no Premiere do Andre, PT e EN.", "canal": "stable", "beta": null}
