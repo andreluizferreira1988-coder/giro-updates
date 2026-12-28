@@ -1,6 +1,8 @@
 {
-  "versao": "0.19.0",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.19_painel.zip",
-  "sha256": "52f5a10cd4b36c25919a94ddbf3f328b9238fd5ea37fef0068ba74ebf41193c5",
-  "notas": "Alpha 0.19: Premiere + After Effects (comp 3D editavel no After), atualizacao direta dentro do plugin, painel responsivo. PixelOrbit pausado."
+  "versao": "0.20.0",
+  "alpha": "0.20",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.20_painel.zip",
+  "sha256": "3c971bed1f9656d86f3748b618feaa85d9bde301046a6f114a82637ca3f0469b",
+  "tamanho": 205680,
+  "notas": "Alpha 0.20: UI/UX reformulada, onboarding igual em 3 passos, loop e blur nativos opcionais desligados por padrao, caminho Premiere provado intocado, carrossel 3D no After. Atualizacao direta por zip de painel. Prova no Premiere/After do Andre pendente."
 }
