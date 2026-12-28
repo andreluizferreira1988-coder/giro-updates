@@ -1,1 +1,6 @@
-{"alpha": "0.17", "versao": "0.17.0", "download": "https://github.com/andreluizferreira1988-coder/giro-updates/releases/download/alpha-0.17/PixelSpin_Alpha_0.17_instalador.zxp", "variantes": {"oficial": "https://github.com/andreluizferreira1988-coder/giro-updates/releases/download/alpha-0.17/PixelSpin_Alpha_0.17_instalador.zxp"}, "sha256": {"oficial": "50b555992081997e21d1248acf378a4f5810d4e561abf996036a167baf0ec85b"}, "notas": "PixelSpin Alpha 0.17 - 3 correcoes sobre a 0.16: desfazer/refazer restaura a midia real pelo objeto da sessao (sem caminho/duplicado nao vira amostra), caminho com #/?/espaco vira file URL escapada por segmento (UNC), host fail-closed (tempo ilegivel nao prova trilha livre; vizinho terminando na agulha nao e removido). So Premiere, so oficial. Prova no Premiere do Andre, PT e EN.", "canal": "stable", "beta": null}
+{
+  "versao": "0.19.0",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.19_painel.zip",
+  "sha256": "52f5a10cd4b36c25919a94ddbf3f328b9238fd5ea37fef0068ba74ebf41193c5",
+  "notas": "Alpha 0.19: Premiere + After Effects (comp 3D editavel no After), atualizacao direta dentro do plugin, painel responsivo. PixelOrbit pausado."
+}
