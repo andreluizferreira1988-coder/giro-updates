@@ -1,8 +1,8 @@
 {
-  "versao": "0.20.0",
-  "alpha": "0.20",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.20_painel.zip",
-  "sha256": "3c971bed1f9656d86f3748b618feaa85d9bde301046a6f114a82637ca3f0469b",
-  "tamanho": 205680,
-  "notas": "Alpha 0.20: UI/UX reformulada, onboarding igual em 3 passos, loop e blur nativos opcionais desligados por padrao, caminho Premiere provado intocado, carrossel 3D no After. Atualizacao direta por zip de painel. Prova no Premiere/After do Andre pendente."
+  "versao": "0.21.0",
+  "alpha": "0.21",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.21_painel.zip",
+  "sha256": "8aa95069bde8b6eb7905f0200665e89267313a4efe2ca9d8e5bb7dcc43802013",
+  "tamanho": 206185,
+  "notas": "Alpha 0.21: aviso de atualizacao uma vez so (mostrar registra, Entendi/Got it dispensa na versao alvo, reabrir nao repete). Carrossel/loop/blur iguais aos da 0.20. Atualizacao direta por zip de painel. Prova no Premiere/After do Andre pendente."
 }
