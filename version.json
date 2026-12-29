@@ -1,9 +1,1 @@
-{
-  "versao": "0.28.0",
-  "version": "0.28.0",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.28_painel.zip",
-  "sha256": "4ef817e9213bc2d5d9dbd98df6cb7c1d7dc98a0efa4c1f8b26c0142fe3e3d0c6",
-  "tamanho": 214628,
-  "bytes": 214628,
-  "notas": "Estado persistente entre hosts (Entendi/onboarding v4), mascara de canto/ancora/bgColor no After. Motor 26 estilos e caminho Premiere provado intocados. Prova no PC pendente."
-}
+{"alpha": "0.29", "versao": "0.29.0", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.29_painel.zip", "variantes": {"oficial": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.29_painel.zip"}, "sha256": "e7d1ae7185dc848c92b592cd1f86d32e187d291113d09f839a12259cd8fb326a", "tamanho": 219404, "painel": {"oficial": {"download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.29_painel.zip", "sha256": "e7d1ae7185dc848c92b592cd1f86d32e187d291113d09f839a12259cd8fb326a", "tamanho": 219404}}, "notas": "PixelSpin Alpha 0.29 - leitura real da sequencia/comp nos dois hosts (dimensoes, proporcao exibida com PAR, duracao, fps, in/out e selecao); formato Da sequencia sem leitura nao cai pra 9:16 assumido, fps ilegivel para nomeado; no After midia selecionada nao vira comp e a comp ativa e relida/conferida ao criar. Motor e caminho Premiere provado intocados. prova no host pendente.", "canal": "stable", "beta": null}
