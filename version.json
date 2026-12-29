@@ -1,1 +1,9 @@
-{"alpha": "0.24", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.24_painel.zip", "notas": "Alpha 0.24: no After, parcial nomeado (desfoque de profundidade, loop de video curto e zoom da camera avisam quando nao entram), validacao estrita antes de criar (tempo duplicado/negativo e fundo de midia sem caminho rejeitados) e import de render com undo/rollback/leitura. Premiere provado intocado; onboarding/aviso uma vez iguais. Logo vetor nova (cards em orbita) no painel/onboarding/icone. Atualizacao direta por zip de painel. Prova no Premiere/After do Andre pendente.", "sha256": "9d7e6d885ee0b71bad608f34c2349d03ab4fb1e470879fd28252017c40a5a6a7", "tamanho": 210878, "versao": "0.24.0"}
+{
+  "versao": "0.28.0",
+  "version": "0.28.0",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.28_painel.zip",
+  "sha256": "4ef817e9213bc2d5d9dbd98df6cb7c1d7dc98a0efa4c1f8b26c0142fe3e3d0c6",
+  "tamanho": 214628,
+  "bytes": 214628,
+  "notas": "Estado persistente entre hosts (Entendi/onboarding v4), mascara de canto/ancora/bgColor no After. Motor 26 estilos e caminho Premiere provado intocados. Prova no PC pendente."
+}
