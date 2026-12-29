@@ -1,8 +1,1 @@
-{
-  "versao": "0.21.0",
-  "alpha": "0.21",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.21_painel.zip",
-  "sha256": "8aa95069bde8b6eb7905f0200665e89267313a4efe2ca9d8e5bb7dcc43802013",
-  "tamanho": 206185,
-  "notas": "Alpha 0.21: aviso de atualizacao uma vez so (mostrar registra, Entendi/Got it dispensa na versao alvo, reabrir nao repete). Carrossel/loop/blur iguais aos da 0.20. Atualizacao direta por zip de painel. Prova no Premiere/After do Andre pendente."
-}
+{"alpha": "0.24", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/giro-updates/main/PixelSpin_Alpha_0.24_painel.zip", "notas": "Alpha 0.24: no After, parcial nomeado (desfoque de profundidade, loop de video curto e zoom da camera avisam quando nao entram), validacao estrita antes de criar (tempo duplicado/negativo e fundo de midia sem caminho rejeitados) e import de render com undo/rollback/leitura. Premiere provado intocado; onboarding/aviso uma vez iguais. Logo vetor nova (cards em orbita) no painel/onboarding/icone. Atualizacao direta por zip de painel. Prova no Premiere/After do Andre pendente.", "sha256": "9d7e6d885ee0b71bad608f34c2349d03ab4fb1e470879fd28252017c40a5a6a7", "tamanho": 210878, "versao": "0.24.0"}
